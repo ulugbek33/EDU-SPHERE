@@ -24,7 +24,6 @@ import java.util.Base64;
 @Component
 public class JWTFilter extends OncePerRequestFilter {
 
-
     private final AuthService authService;
     private final PasswordEncoder passwordEncoder;
 
